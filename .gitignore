@@ -1,0 +1,13 @@
+ironsight/uploads/*
+!ironsight/uploads/.gitkeep
+ironsight/processed/*
+!ironsight/processed/.gitkeep
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/

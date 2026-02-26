@@ -1,0 +1,191 @@
+/* IronSight — Dark Analytical Theme */
+
+:root {
+  --iron-red:     #ef4444;
+  --iron-bg:      #0d0d0d;
+  --iron-surface: #1a1a1a;
+  --iron-border:  #2d2d2d;
+  --iron-text:    #e0e0e0;
+  --iron-muted:   #9ca3af;
+  --iron-green:   #22c55e;
+  --iron-blue:    #3b82f6;
+}
+
+/* ─── Base ─────────────────────────────────────────────────────── */
+body {
+  background-color: var(--iron-bg) !important;
+  color: var(--iron-text) !important;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Cards ─────────────────────────────────────────────────────── */
+.card {
+  background-color: var(--iron-surface) !important;
+  border: 1px solid var(--iron-border) !important;
+  border-radius: 10px !important;
+}
+
+.card-body {
+  padding: 1rem !important;
+}
+
+/* ─── Metric cards ──────────────────────────────────────────────── */
+.metric-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--iron-red);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+.metric-label {
+  font-size: 0.7rem;
+  color: var(--iron-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+}
+
+/* ─── Nav / tabs ────────────────────────────────────────────────── */
+.nav-tabs {
+  border-bottom: 1px solid var(--iron-border) !important;
+}
+
+.nav-tabs .nav-link {
+  color: var(--iron-muted) !important;
+  border: none !important;
+  border-bottom: 2px solid transparent !important;
+  border-radius: 0 !important;
+  padding: 0.4rem 0.75rem !important;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-tabs .nav-link:hover {
+  color: var(--iron-text) !important;
+}
+
+.nav-tabs .nav-link.active {
+  color: var(--iron-red) !important;
+  background: transparent !important;
+  border-bottom-color: var(--iron-red) !important;
+}
+
+/* ─── Upload component ──────────────────────────────────────────── */
+#upload-video:hover {
+  border-color: var(--iron-red) !important;
+  color: var(--iron-text) !important;
+  transition: border-color 0.2s ease;
+}
+
+/* ─── Dropdown ──────────────────────────────────────────────────── */
+.Select-control,
+.Select-menu-outer {
+  background-color: var(--iron-surface) !important;
+  border-color: var(--iron-border) !important;
+  color: var(--iron-text) !important;
+}
+
+.Select-value-label,
+.Select-option {
+  color: var(--iron-text) !important;
+}
+
+.Select-option.is-focused {
+  background-color: #2a2a2a !important;
+}
+
+.Select-option.is-selected {
+  background-color: var(--iron-red) !important;
+}
+
+/* ─── Input ─────────────────────────────────────────────────────── */
+input.form-control {
+  background-color: var(--iron-surface) !important;
+  border-color: var(--iron-border) !important;
+  color: var(--iron-text) !important;
+}
+
+input.form-control:focus {
+  border-color: var(--iron-red) !important;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25) !important;
+}
+
+/* ─── Button ────────────────────────────────────────────────────── */
+.btn-danger {
+  background-color: var(--iron-red) !important;
+  border-color: var(--iron-red) !important;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.btn-danger:hover:not(:disabled) {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+.btn-danger:disabled {
+  opacity: 0.35;
+}
+
+/* ─── Progress bar ──────────────────────────────────────────────── */
+.progress {
+  background-color: var(--iron-border) !important;
+}
+
+.progress-bar {
+  background-color: var(--iron-red) !important;
+}
+
+/* ─── Video element ─────────────────────────────────────────────── */
+video {
+  background-color: #111 !important;
+  border: 1px solid var(--iron-border);
+  border-radius: 10px;
+}
+
+/* ─── Plotly chart containers ───────────────────────────────────── */
+.js-plotly-plot .plotly .main-svg {
+  border-radius: 8px;
+}
+
+/* ─── Alerts ────────────────────────────────────────────────────── */
+.alert-warning {
+  background-color: rgba(245, 158, 11, 0.15) !important;
+  border-color: rgba(245, 158, 11, 0.4) !important;
+  color: #fbbf24 !important;
+}
+
+.alert-danger {
+  background-color: rgba(239, 68, 68, 0.15) !important;
+  border-color: rgba(239, 68, 68, 0.4) !important;
+  color: #fca5a5 !important;
+}
+
+/* ─── Scrollbar (Webkit) ────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--iron-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--iron-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* ─── Horizontal rule ───────────────────────────────────────────── */
+hr {
+  border-color: var(--iron-border) !important;
+  opacity: 1 !important;
+}
